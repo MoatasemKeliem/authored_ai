@@ -1,0 +1,51 @@
+#admin-article-page {
+    margin-top: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#admin-Articles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* border: 2.5px solid #ee4d38; */
+    border-radius: 35px;
+    width: 50em;
+    padding: 3em;
+    margin: auto;
+}
+
+#admin-Articles h2 {
+    margin: 1em 0;
+}
+
+
+
+.singleArticle {
+    border-radius: 10px;
+    box-shadow: 20px 20px 20px 20px lightgray;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: ease-in-out 0.5s;
+    max-width: 40em;
+    margin-bottom: 6em;
+}
+
+.singleArticle p {
+    margin: 0.2em;
+}
+
+.singleArticle:hover {
+    scale: 1.1;
+    margin: 3em 0;
+}
+
+#button-div button {
+    margin: 1em 1em;
+}

@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  color: #333333;
+}
+
+body {
+  margin: 0;
+  background-color: #F5F5F5;
+}
+
+button {
+  width: 10em;
+  height: 2em;
+  border-radius: 10px;
+  border: 0px solid black;
+  transition: ease-in-out 0.3s;
+  background-color: #C1E1C1;
+  font-size: 0.85em;
+}
+
+button:hover {
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+input {
+  padding-left: 0.2em;
+  width: 15em;
+  height: 2em;
+  border-radius: 10px;
+  border: 2px solid lightgray;
+}
+
+textarea {
+  padding-left: 0.2em;
+  min-width: 20em;
+  min-height: 10em;
+  border-radius: 10px;
+  border: 2px solid lightgray;
+}
+
+select {
+  width: 8em;
+  text-align: center;
+  height: 1.8em;
+  border: 2.5px solid lightgray;
+  border-radius: 10px;
+}
+
+.deleteButton {
+  transition: ease-in-out 0.5s;
+}
+
+.deleteButton:hover {
+  background-color: #FF6347;
+}

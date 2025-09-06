@@ -1,0 +1,45 @@
+#admin-page {
+    margin-top: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+#admin-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 20px 20px 20px 20px lightgray;
+    border-radius: 35px;
+    width: 45em;
+    padding: 2em 3em;
+    margin: auto;
+    text-align: center;
+}
+
+#admin-section h2 {
+    margin-bottom: 1em;
+}
+
+
+#admin-links {
+    display: flex;
+    justify-content: space-between;
+    width: 25em;
+}
+
+#create-article-section label {
+    margin-bottom: 1em;
+}
+
+#text {
+    max-width: 65em;
+}
+
+#create-article-section button {
+    margin: 1.5em 0;
+}

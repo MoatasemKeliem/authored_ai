@@ -1,0 +1,49 @@
+.author-page {
+    margin-top: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.title {
+    margin: 1.5em 0;
+}
+
+.author {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 20px 20px 20px 20px lightgray;
+    border-radius: 35px;
+    width: 20em;
+    padding: 3em;
+    margin: auto;
+    transition: ease-in-out 0.5s;
+}
+
+.author h3 {
+    margin-bottom: 1em;
+    font-size: 1.5em;
+}
+
+
+
+.article p {
+    margin: 0.5em;
+}
+
+.span-desc {
+    font-weight: 700;
+}
+
+.author:hover {
+    scale: 1.2;
+}
+
+.author button {
+    margin: 0.5em 0;
+    font-weight: 500;
+    font-size: 1em;
+}

@@ -1,0 +1,60 @@
+#users-page {
+    margin-top: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-to-create {
+    margin-bottom: 3em;
+}
+
+#all-users {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 2.5px solid #ee4d38; */
+    border-radius: 35px;
+    width: 70em;
+    padding: 3em;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.allArticles h2 {
+    margin-bottom: 1em;
+}
+
+.singleUser {
+    border-radius: 10px;
+    box-shadow: 20px 20px 20px 20px lightgray;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: ease-in-out 0.5s;
+    max-width: 40em;
+    margin: 3em 4em;
+    height: 20em;
+}
+
+.singleUser h2,
+h3,
+h4 {
+    margin: 0.2em;
+}
+
+.singleUser select {
+    margin: 1em 0;
+}
+
+
+.singleUser button {
+    margin: 1em 0;
+}
+
+.singleUser:hover {
+    scale: 1.1;
+    margin: 3em 0;
+}

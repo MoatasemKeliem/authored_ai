@@ -1,0 +1,54 @@
+#author-articles-page {
+    margin-top: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.allArticles-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* border: 2.5px solid #ee4d38; */
+    border-radius: 35px;
+    width: 80em;
+    padding: 3em;
+    margin: auto;
+    text-align: center;
+}
+
+.allArticles h2 {
+    margin-bottom: 1em;
+}
+
+.singleArticles {
+    border-radius: 10px;
+    box-shadow: 20px 20px 20px 20px lightgray;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: ease-in-out 0.5s;
+    width: 70em;
+    margin-bottom: 6em;
+}
+
+.singleArticles p {
+    margin: 2em 0;
+}
+
+.singleArticles p span {
+    font-weight: 700;
+}
+
+.span-desc {
+    font-weight: 700;
+}
+
+.singleArticle button {
+    margin: 1em 0;
+}

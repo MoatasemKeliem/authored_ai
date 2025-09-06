@@ -1,0 +1,23 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    height: 5em;
+    box-shadow: 5px 5px 5px 5px lightgray;
+    border-top: 0px;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list-item {
+    margin-right: 15px;
+    list-style: none;
+}
+
+.navLink {
+    text-decoration: none;
+}

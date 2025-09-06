@@ -1,0 +1,23 @@
+#logoutButton {
+    font-size: 1.3em;
+    color: #C1E1C1;
+    /* border-radius: 15px; */
+    border: 2px solid #C1E1C1;
+    background-color: aliceblue;
+    width: 5em;
+    transition: ease-in-out 0.5s;
+
+}
+
+#logoutButton:hover {
+    background-color: #FF6347;
+    cursor: pointer;
+    border: 1px solid lightgray;
+    color: aliceblue;
+}
+
+.navbar #logo {
+    text-decoration: none;
+    padding: 0.5em;
+    margin-left: 1em;
+}
